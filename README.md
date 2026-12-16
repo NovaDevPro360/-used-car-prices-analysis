@@ -34,18 +34,23 @@ The analysis focuses on a selected set of features related to vehicle specificat
 ## Project Structure
 
 ```text
+
 cardekho-used-car-analysis/
+│
+├── data/
+│   └── README.md
 │
 ├── notebooks/
 │   └── 01_data_understanding.ipynb
-│
-├── data/
 │
 ├── reports/
 │
 ├── README.md
 │
-└── requirements.txt
+├── requirements.txt
+│
+└── .gitignore
+
 ```
 
 ## Project Workflow
