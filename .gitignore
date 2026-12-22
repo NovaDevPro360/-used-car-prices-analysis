@@ -14,7 +14,9 @@ venv/
 data/*.csv
 data/*.xlsx
 data/*.parquet
-
+# Dataset files
+data/Raw/
+data/processed/
 # System files
 .DS_Store
 Thumbs.db
